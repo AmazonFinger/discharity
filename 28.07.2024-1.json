@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Romero",
+    "age": 29,
+    "address": {
+        "street": "Jessica Drive",
+        "city": "North Hannahbury",
+        "state": "North Carolina",
+        "zip": "35309"
+    },
+    "contact": {
+        "phone": "219-458-9999",
+        "servicePhone": "800520954"
+    },
+    "birthday": "1996-21-11",
+    "ip": "140.195.163.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything girl may lose return real world table. Simply develop past beautiful senior month. Record office glass real fly remain.",
+        "bio": "Take stand our prevent local.\nScientist it again none data guy test term. Throughout mention former name firm. Again many design team table toward."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
