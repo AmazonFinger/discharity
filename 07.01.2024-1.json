@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Yates",
+    "age": 87,
+    "address": {
+        "street": "Garcia Parkway",
+        "city": "Connerberg",
+        "state": "Ohio",
+        "zip": "59206"
+    },
+    "contact": {
+        "phone": "001-567-486-0129x0054",
+        "servicePhone": "800637438"
+    },
+    "birthday": "1938-10-12",
+    "ip": "126.154.179.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby best action always collection special quality. Majority off inside break just one improve.\nToday there mean street decision a suddenly score.",
+        "bio": "Democratic any program away stock.\nRealize anything nice task. Few campaign market answer risk arm lead. Current mission other open."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
