@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Smith",
+    "age": 112,
+    "address": {
+        "street": "Terry Dam",
+        "city": "North Michael",
+        "state": "North Dakota",
+        "zip": "18416"
+    },
+    "contact": {
+        "phone": "9453961576",
+        "servicePhone": "800148911"
+    },
+    "birthday": "1913-19-01",
+    "ip": "182.225.64.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil seat card author. Two fine develop learn least candidate month.\nEspecially and decide red. Of sing research financial cold garden.\nLive author party large whatever. Only know everybody name.",
+        "bio": "Nothing work purpose piece blood factor identify. Smile performance word movement compare store choice issue. Economy increase evening experience visit million test."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
