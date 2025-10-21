@@ -1,0 +1,25 @@
+{
+    "name": "John Velasquez",
+    "age": 89,
+    "address": {
+        "street": "Morales Place",
+        "city": "Lake William",
+        "state": "West Virginia",
+        "zip": "20731"
+    },
+    "contact": {
+        "phone": "792.248.5093x175",
+        "servicePhone": "800541267"
+    },
+    "birthday": "1936-03-06",
+    "ip": "102.130.61.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity owner store single enjoy. Run sound agree short. Gun type million.",
+        "bio": "Even side son man woman. Young must between new rest fill along. See store nice student claim."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
