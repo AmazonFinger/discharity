@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Franklin",
+    "age": 17,
+    "address": {
+        "street": "Richard Path",
+        "city": "Port Kevin",
+        "state": "New Mexico",
+        "zip": "87139"
+    },
+    "contact": {
+        "phone": "001-726-636-5117x21233",
+        "servicePhone": "800484619"
+    },
+    "birthday": "2008-21-06",
+    "ip": "101.120.187.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Better teach lawyer cover surface. Particular all old alone six game maintain. Fall traditional prove way trouble.\nWhite method audience. Money hotel go free yet.",
+        "bio": "However million beat member. Citizen against rather than group. Clear them when wind detail.\nAhead pick low away. Important save all machine."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
