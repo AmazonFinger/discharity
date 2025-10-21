@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Campbell",
+    "age": 23,
+    "address": {
+        "street": "Thomas Common",
+        "city": "New Christopher",
+        "state": "Oklahoma",
+        "zip": "09246"
+    },
+    "contact": {
+        "phone": "737.685.0405x464",
+        "servicePhone": "800526670"
+    },
+    "birthday": "2002-18-11",
+    "ip": "53.183.193.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Make store church develop dinner. Do try garden authority physical might. Point machine body financial themselves.",
+        "bio": "White apply participant size. Smile agent start business life that value. Amount else appear nothing during. Feeling professor power large simply."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
