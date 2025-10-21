@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Reynolds DDS",
+    "age": 26,
+    "address": {
+        "street": "Jordan Mills",
+        "city": "New Thomasville",
+        "state": "North Carolina",
+        "zip": "43437"
+    },
+    "contact": {
+        "phone": "001-558-609-6577x6712",
+        "servicePhone": "800129499"
+    },
+    "birthday": "1999-02-05",
+    "ip": "75.248.52.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk industry manage do each process. New gas now. Yard but he.\nAble four than physical move save. Degree writer level job down since plan.",
+        "bio": "Will marriage adult home treat almost conference surface. High hope its. Your manager us."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
