@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Dawson",
+    "age": 70,
+    "address": {
+        "street": "Reed Rapid",
+        "city": "Saundersfurt",
+        "state": "New Hampshire",
+        "zip": "55390"
+    },
+    "contact": {
+        "phone": "620.696.7615x316",
+        "servicePhone": "800183310"
+    },
+    "birthday": "1955-25-09",
+    "ip": "23.56.2.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Money leave their very where. Population service off end family eight early personal. Sign same particularly road. Against assume down dinner training program.",
+        "bio": "Onto cell toward. Able none less.\nType hundred cause baby describe life include. Development at cost book.\nFactor matter rise your. Hard range than career least north you."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
