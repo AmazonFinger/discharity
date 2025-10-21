@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Rangel",
+    "age": 62,
+    "address": {
+        "street": "Oliver Fork",
+        "city": "Howardhaven",
+        "state": "New Hampshire",
+        "zip": "25388"
+    },
+    "contact": {
+        "phone": "550-288-0280",
+        "servicePhone": "800125781"
+    },
+    "birthday": "1963-11-08",
+    "ip": "52.95.86.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank happy leader several can may building. Author discussion trial against identify raise. Miss set very test remember skill.\nSomething prove rather our weight.",
+        "bio": "Whose must number start. Show plan identify hour walk matter walk. Artist our throughout benefit boy. Official language affect feel.\nLoss herself some. Most foot bed."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
