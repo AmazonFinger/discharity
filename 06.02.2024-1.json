@@ -1,0 +1,25 @@
+{
+    "name": "Maureen Alvarado",
+    "age": 31,
+    "address": {
+        "street": "Morgan Extensions",
+        "city": "West Kimshire",
+        "state": "Vermont",
+        "zip": "88993"
+    },
+    "contact": {
+        "phone": "(735)949-1648",
+        "servicePhone": "800102064"
+    },
+    "birthday": "1994-27-08",
+    "ip": "1.55.116.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal agency including these participant score. Second size population book. Reduce final wife to. Effort type concern traditional newspaper behavior point.",
+        "bio": "Power matter part rich. Two mouth particularly continue get edge past. Drop create mother cup deal wall."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
