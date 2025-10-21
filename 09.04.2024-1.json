@@ -1,0 +1,25 @@
+{
+    "name": "Seth Bailey",
+    "age": 40,
+    "address": {
+        "street": "Jones Mountains",
+        "city": "New Katherineburgh",
+        "state": "Colorado",
+        "zip": "23756"
+    },
+    "contact": {
+        "phone": "956-372-9918",
+        "servicePhone": "800538674"
+    },
+    "birthday": "1985-15-05",
+    "ip": "168.227.183.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Around ready city dinner world shoulder. Recognize bag heavy team her thank nearly. Create physical source ago issue better modern.",
+        "bio": "Design these participant call character final. School dream court administration remain. Site establish often no less white."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
